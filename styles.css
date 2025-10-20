@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(40, 40, 40);
+    background-color: rgb(64, 62, 62);
 }
 
 h1 {
@@ -9,5 +9,35 @@ h1 {
 }
 /* Start here by styling the main div section */
 .main {
-    
+    background-color: rgb(255, 167, 3);
+    width: fit-content;
+    padding: 100px;
+    border: dotted 35px;
+    border-radius: 10px;
+    margin-left: auto;   
+    margin-right: auto;
+}
+
+div {
+    font-size: 60px;
+}
+
+span {
+    padding: 50px;
+}
+
+span::after {
+    content: "??";
+}
+
+span:active::after {
+    content: "☠️";
+}
+
+#s3:active::after {
+    content: "👻";
+}
+
+span:hover {
+    background-color: coral;
 }
