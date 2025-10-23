@@ -23,7 +23,7 @@ div {
 }
 
 span {
-    padding: 50px;
+    padding: 10px;
 }
 
 span::after {
@@ -39,5 +39,7 @@ span:active::after {
 }
 
 span:hover {
-    background-color: coral;
+    background-color: rgb(210, 119, 27);
+    border: 2px solid rgb(178, 153, 107);
+    
 }
